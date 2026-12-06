@@ -6,6 +6,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: default
     steps:
       - uses: actions/checkout@v4
       - name: Build Android64
@@ -17,4 +20,3 @@ jobs:
         with:
           name: MyMod-Android64
           path: default/build/*.geode
-          
